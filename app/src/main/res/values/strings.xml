@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Gastronomía del Mundo</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="txtTab1">Cocina Internacional</string>
+    <string name="txtTab2">Ingredientes Exóticos</string>
+    <string name="txtTab3">Tradiciones Culinarias</string>
+</resources>
